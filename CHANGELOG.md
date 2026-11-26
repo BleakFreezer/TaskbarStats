@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.1.0
+## 1.1.0 (BETA)
 - Two display modes: **Taskbar** and **Floating Overlay** (always on top, draggable, position saved).
 - Taskbar alignment via anchor (Left / Center / Right) plus X/Y offset in `pt` or `px`.
 - Stacked (2-row / multi-line) and Horizontal (1-row) layouts, with aligned label/value columns.
